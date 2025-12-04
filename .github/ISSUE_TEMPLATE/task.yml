@@ -1,0 +1,52 @@
+name: 📋 Task / Chore
+description: Создать задачу на техническое обслуживание или улучшение
+title: "[TASK]: "
+labels: ["chore"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание задачи
+      description: Что нужно сделать?
+      placeholder: "Подробно опишите задачу"
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Чек-лист
+      description: Разбейте задачу на шаги
+      placeholder: |
+        - [ ] Шаг 1
+        - [ ] Шаг 2
+        - [ ] Шаг 3
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Приоритет
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: layers
+    attributes:
+      label: Затрагиваемые слои
+      options:
+        - label: Frontend (веб-интерфейс)
+        - label: Backend (логика симуляции, API)
+        - label: Simulation (ядро симуляции)
+        - label: Documentation
+        - label: CI/CD
+        - label: Testing
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Дополнительная информация

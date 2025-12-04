@@ -1,0 +1,80 @@
+name: 🎯 Epic / Крупная фича
+description: Создать epic для большой функциональности
+title: "[EPIC]: "
+labels: ["feature", "epic"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание epic
+      description: Высокоуровневое описание большой функциональности
+      placeholder: "Что будет реализовано в рамках этого epic?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: Цели и задачи
+      description: Основные цели и подзадачи
+      placeholder: |
+        ## Основные цели:
+        - Цель 1
+        - Цель 2
+
+        ## Подзадачи:
+        - [ ] Задача 1
+        - [ ] Задача 2
+        - [ ] Задача 3
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Приоритет
+      options:
+        - Low
+        - Medium
+        - High
+        - Critical
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Сложность
+      options:
+        - Small (1-2 недели)
+        - Medium (2-4 недели)
+        - Large (1-2 месяца)
+        - Extra Large (2+ месяца)
+
+  - type: checkboxes
+    id: layers
+    attributes:
+      label: Затрагиваемые слои
+      options:
+        - label: Frontend (веб-интерфейс)
+        - label: Backend (логика симуляции, API)
+        - label: Simulation (ядро симуляции)
+        - label: Strategy (логика ставок и розыгрыша)
+        - label: Testing
+        - label: Documentation
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приемки
+      description: Когда epic считается завершенным?
+      placeholder: "Список критериев, по которым можно будет закрыть epic"
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Риски и зависимости
+      description: Возможные риски и зависимости от других задач
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Дополнительная информация

@@ -1,0 +1,43 @@
+name: 🚀 Feature Request
+description: Предложить новую фичу или улучшение для симулятора Joker
+title: "[FEATURE]: "
+labels: ["feature", "enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание фичи
+      description: Подробно опишите предлагаемую фичу или улучшение
+      placeholder: "Что именно нужно реализовать и зачем?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Сценарий использования
+      description: Опишите, как эта фича будет использоваться
+      placeholder: "Как пользователь будет взаимодействовать с этой фичей?"
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Предлагаемая реализация
+      description: Если есть идеи по реализации, опишите их
+      placeholder: "Технические детали, архитектурные решения..."
+
+  - type: checkboxes
+    id: layers
+    attributes:
+      label: Затрагиваемые слои
+      options:
+        - label: Frontend (веб-интерфейс)
+        - label: Backend (логика симуляции, API)
+        - label: Simulation (ядро симуляции)
+        - label: Strategy (логика ставок и розыгрыша)
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Дополнительная информация
+      description: Любая другая информация, которая может быть полезна
